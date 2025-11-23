@@ -44,7 +44,7 @@ func main() {
 	// serve frontend
 	r.Static("/static", "./static")
 
-	// ----- USERS -----
+	// -----TOTAL USERS -----
 	r.POST("/users", func(c *gin.Context) {
 		var body map[string]string
 		if err := c.BindJSON(&body); err != nil {
@@ -151,4 +151,5 @@ func main() {
 
 	r.Run(":8080")
 }
+
 
